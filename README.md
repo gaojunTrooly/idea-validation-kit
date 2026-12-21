@@ -18,6 +18,7 @@
 | 不知道找谁聊 | [找人和访谈模板](templates/interview.md) | 筛选题、邀请话术、30分钟提纲 |
 | 有笔记，不知道怎么判断 | [AI 提示词](prompts/README.md) | 可追溯证据、反例和下一步 |
 | 想先看完整过程 | [模拟案例：自由职业者催款助手](examples/payment-followup.md) | 从宽泛想法到缩小试点 |
+| 收到订单，还不确定谁会用产品 | [模拟案例：店主买海报，店员会自己做吗？](examples/menu-poster.md) | 分清服务付款、自助试用和再次使用 |
 | 想判断该不该继续 | [决策记录](templates/decision.md) | 继续、调整或停止的理由 |
 
 ## 今天就能做的一步
